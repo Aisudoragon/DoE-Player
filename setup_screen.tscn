@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dvcwneykgthkf"]
+
+[node name="SetupScreen" type="Control" unique_id=796705286]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=854896339]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DifficultyVBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=1682656912]
+layout_mode = 2
+
+[node name="DifficultyLabel" type="Label" parent="VBoxContainer/DifficultyVBoxContainer" unique_id=1388779483]
+layout_mode = 2
+text = "Difficulty"
+horizontal_alignment = 1
+
+[node name="DifficultyButtons" type="HBoxContainer" parent="VBoxContainer/DifficultyVBoxContainer" unique_id=1157529942]
+layout_mode = 2
+alignment = 1
+
+[node name="VeryEasyDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=321595163]
+layout_mode = 2
+text = "Very easy"
+
+[node name="EasyDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=1809525931]
+layout_mode = 2
+text = "Easy"
+
+[node name="MediumDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=1716047822]
+layout_mode = 2
+text = "Medium"
+
+[node name="HardDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=769761297]
+layout_mode = 2
+text = "Hard"
+
+[node name="VeryHardDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=798808907]
+layout_mode = 2
+text = "Very hard"
+
+[node name="ImpossibleDifficultyButton" type="Button" parent="VBoxContainer/DifficultyVBoxContainer/DifficultyButtons" unique_id=2130616360]
+layout_mode = 2
+text = "Impossible"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer" unique_id=1806730546]
+layout_mode = 2
+
+[node name="BossVBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=501198725]
+layout_mode = 2
+
+[node name="BossLabel" type="Label" parent="VBoxContainer/BossVBoxContainer" unique_id=1396401059]
+layout_mode = 2
+text = "Boss"
+horizontal_alignment = 1
+
+[node name="BossButtons" type="HBoxContainer" parent="VBoxContainer/BossVBoxContainer" unique_id=1870748816]
+layout_mode = 2
+alignment = 1
+
+[node name="BossButton1" type="Button" parent="VBoxContainer/BossVBoxContainer/BossButtons" unique_id=492140408]
+layout_mode = 2
+text = "1"
+
+[node name="BossButton2" type="Button" parent="VBoxContainer/BossVBoxContainer/BossButtons" unique_id=1923726982]
+layout_mode = 2
+text = "2"
+
+[node name="BossButton3" type="Button" parent="VBoxContainer/BossVBoxContainer/BossButtons" unique_id=143053657]
+layout_mode = 2
+text = "3"
+
+[node name="BossButton4" type="Button" parent="VBoxContainer/BossVBoxContainer/BossButtons" unique_id=1692898562]
+layout_mode = 2
+text = "4"
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer" unique_id=2130517236]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1934084910]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Play"
+
+[node name="SeedLineEdit" type="LineEdit" parent="VBoxContainer" unique_id=1525537814]
+layout_mode = 2
+size_flags_horizontal = 4
+placeholder_text = "Seed"
+max_length = 6
