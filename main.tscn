@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ecvvsqqpgvxb"]
+
+[sub_resource type="GDScript" id="GDScript_xc7nk"]
+script/source = "extends Button
+
+
+func _on_pressed() -> void:
+	get_tree().root.propagate_notification(NOTIFICATION_WM_CLOSE_REQUEST)
+	get_tree().quit()
+"
+
+[node name="Main" type="Node" unique_id=611321366]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=978082234]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SetupButton" type="Button" parent="VBoxContainer" unique_id=2092852167]
+layout_mode = 2
+text = "Play"
+
+[node name="OptionsButton" type="Button" parent="VBoxContainer" unique_id=1744207756]
+layout_mode = 2
+text = "Options"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer" unique_id=737979329]
+layout_mode = 2
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=1054866009]
+layout_mode = 2
+text = "Exit"
+script = SubResource("GDScript_xc7nk")
+
+[connection signal="pressed" from="VBoxContainer/ExitButton" to="VBoxContainer/ExitButton" method="_on_pressed"]
