@@ -113,6 +113,31 @@ text = "4"
 [node name="HSeparator2" type="HSeparator" parent="VBoxContainer" unique_id=2130517236]
 layout_mode = 2
 
+[node name="ModifiersVBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=1493635335]
+layout_mode = 2
+
+[node name="ModifiersLabel" type="Label" parent="VBoxContainer/ModifiersVBoxContainer" unique_id=1747779354]
+layout_mode = 2
+text = "Additional modifiers"
+horizontal_alignment = 1
+
+[node name="ModifiersButtons" type="HBoxContainer" parent="VBoxContainer/ModifiersVBoxContainer" unique_id=1057033340]
+layout_mode = 2
+alignment = 1
+
+[node name="NoFuseModifierButton" type="Button" parent="VBoxContainer/ModifiersVBoxContainer/ModifiersButtons" unique_id=34801256]
+layout_mode = 2
+toggle_mode = true
+text = "No fusing"
+
+[node name="LessAbsorbModifierButton" type="Button" parent="VBoxContainer/ModifiersVBoxContainer/ModifiersButtons" unique_id=1569264404]
+layout_mode = 2
+toggle_mode = true
+text = "Less absorption"
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer" unique_id=1145582585]
+layout_mode = 2
+
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1934084910]
 layout_mode = 2
 size_flags_horizontal = 3
